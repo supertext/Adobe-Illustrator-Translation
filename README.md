@@ -1,5 +1,7 @@
 # Adobe Illustrator Translation
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17892/badge)](https://www.bestpractices.dev/projects/17892)
+
 Round-trip translation for Adobe Illustrator files, by [Supertext](https://www.supertext.com).
 
 Export all text from an `.ai` document to **XLIFF 1.2**, translate it in any CAT tool or TMS (memoQ, Trados, Phrase, …), and import the translations back into the **same text frames with their formatting intact**: one translated copy of the document per language.
@@ -128,3 +130,5 @@ MIT, see [LICENSE](LICENSE). © Supertext AG
 ## Support
 
 Questions, problems or ideas? Use the [Supertext support form](https://integrations.supertext.com/en/support?platform=adobe-illustrator): describe what happened and you get an answer by email, in your language. Requests are tracked as issues in this repository, without your name and email address. Developers are welcome to open issues and pull requests here directly. Security issues: see [SECURITY.md](SECURITY.md).
+
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
